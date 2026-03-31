@@ -1,0 +1,43 @@
+//calculadora de operacoes basicas
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(){
+char operacao;
+float calculo;
+float n1,n2;
+
+printf("Digite o primeiro numero\n ");
+scanf("%f",&n1);
+printf("Digite o segundo numero\n ");
+scanf("%f",&n2);
+
+printf("Digite a operacao(+,-,*,/) \n");
+scanf(" %c",&operacao);
+
+switch(operacao){
+case '+':
+calculo = n1+n2;
+printf("Resultado: %f\n",calculo);
+break;
+case'-':
+calculo = n1-n2;
+printf("Resultado: %f\n",calculo);
+break;
+case '*':
+calculo = n1*n2;
+printf("Resultado: %f\n",calculo);
+break;
+case'/':
+if(n2==0){
+printf("Divisao por zero nao permitida\n");
+}
+else{
+calculo = n1/n2;
+printf("Resultado: %f\n",calculo);
+}
+break;
+default:
+printf("Invalido\n");
+}
+}
